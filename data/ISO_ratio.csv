@@ -1,0 +1,4 @@
+method,detector_u_pct,emission_rate_u_pct,anisotropy_and_distance_u_pct,total_u_pct
+GRAVEL,1.3,1.1,0.7,1.8
+MAXED,1.4,1.1,0.7,1.9
+RooUnfoldBayes,1.2,1.1,0.7,1.8
